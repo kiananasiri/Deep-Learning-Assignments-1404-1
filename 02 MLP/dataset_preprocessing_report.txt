@@ -1,0 +1,60 @@
+# Breast Cancer Wisconsin Dataset: Description and Preprocessing Steps
+
+## Dataset Description
+
+The Breast Cancer Wisconsin dataset is utilized in this analysis. The dataset was originally obtained from the University of Wisconsin Hospitals, Madison from Dr. William H. Wolberg. It is comprised of features computed from a digitized image of a fine needle aspirate (FNA) of a breast mass, describing characteristics of the cell nuclei present in the image.
+
+The dataset is structured with 569 instances, each representing a patient case. For each instance, 30 features are provided, which are computed from the digitized image. These features include various measurements such as radius, texture, perimeter, area, smoothness, compactness, concavity, concave points, symmetry, and fractal dimension. For each feature, the mean, standard error, and "worst" (mean of the three largest values) are calculated, resulting in the 30 features.
+
+The target variable, diagnosis, is encoded as 'M' for malignant and 'B' for benign. In the dataset, 357 cases are classified as benign and 212 as malignant.
+
+## Preprocessing Steps
+
+Several preprocessing steps were performed on the dataset to prepare it for the machine learning model:
+
+1. **Data Loading**: The dataset was loaded from a CSV file into a pandas DataFrame for analysis and manipulation.
+
+2. **Data Exploration**: Initial exploration was conducted to understand the structure and characteristics of the data. The first few rows were examined, and descriptive statistics were generated to gain insights into the data distribution.
+
+3. **Data Type Analysis**: The data types of all columns were inspected to ensure appropriate handling during preprocessing.
+
+4. **Target Variable Encoding**: The categorical target variable 'diagnosis' was encoded numerically, where 'M' (malignant) was mapped to 1 and 'B' (benign) was mapped to 0.
+
+5. **Missing Value Handling**: The dataset was checked for missing values. It was found that the 'Unnamed: 32' column contained only missing values, and was therefore removed from the dataset.
+
+6. **Feature Selection**: The 'id' column was identified as a non-predictive feature and was removed from the dataset to prevent any potential bias in the model.
+
+7. **Data Splitting**: The dataset was split into training, validation, and test sets. First, 30% of the data was allocated for testing, and the remaining 70% was used for training. Then, the test set was further split, with 50% used for validation and 50% retained for final testing.
+
+8. **Feature Standardization**: The features were standardized using the StandardScaler from scikit-learn. This transformation ensures that all features have a mean of 0 and a standard deviation of 1, which is important for the neural network to work effectively.
+
+These preprocessing steps were essential to prepare the data for the multilayer perceptron (MLP) model. The standardized features and encoded target variable were then used to train and evaluate various optimization algorithms for the neural network.
+
+## MLP Architecture Details
+
+The Multilayer Perceptron (MLP) architecture implemented for this breast cancer classification task is structured as follows:
+
+1. **Input Layer**: The input layer is designed to accept the 30 standardized features extracted from the breast cancer dataset. Each input neuron corresponds to one feature from the dataset.
+
+2. **First Hidden Layer**: The first hidden layer consists of 16 neurons. Each neuron is activated using the Rectified Linear Unit (ReLU) activation function. ReLU was selected for its computational efficiency and ability to mitigate the vanishing gradient problem.
+
+3. **Second Hidden Layer**: The second hidden layer is composed of 64 neurons, also utilizing the ReLU activation function. This expansion in the number of neurons allows the network to learn more complex patterns in the data.
+
+4. **Third Hidden Layer**: The third hidden layer further expands to 128 neurons with ReLU activation. This progressive increase in layer width enables the network to capture increasingly abstract representations of the input data.
+
+5. **Output Layer**: The output layer consists of a single neuron with a sigmoid activation function. The sigmoid function is appropriate for binary classification tasks as it maps the output to a probability value between 0 and 1, where values closer to 1 indicate a higher probability of malignancy.
+
+6. **Model Compilation**: The model is compiled with the binary cross-entropy loss function, which is suitable for binary classification problems. Various optimization algorithms were evaluated:
+   - Stochastic Gradient Descent (SGD) with momentum (0.9)
+   - Adam optimizer with adaptive learning rates
+   - RMSprop optimizer
+   - Adagrad optimizer
+
+7. **Training Parameters**:
+   - Batch Size: 32 samples per gradient update
+   - Epochs: 100 complete passes through the training dataset
+   - Validation: Model performance was monitored on the validation set during training
+
+8. **Regularization**: No explicit regularization techniques such as dropout or L1/L2 regularization were applied in this architecture. The model relies on the inherent regularization provided by the optimization algorithms and early stopping based on validation performance.
+
+This MLP architecture was chosen for its balance between model complexity and computational efficiency. The increasing width of hidden layers allows the model to learn hierarchical representations of the data, which is beneficial for capturing the complex patterns necessary for accurate breast cancer classification.
