@@ -5,3 +5,5 @@
 /CIFAR-10-Pickle
 /CIFAR-10-Pickle.zip
 *.csv
+*.zip
+/05 LLM-Bonous/gpt2-imdb-model

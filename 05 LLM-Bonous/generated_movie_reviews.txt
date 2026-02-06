@@ -1,0 +1,51 @@
+================================================================================
+GENERATED MOVIE REVIEWS - Fine-tuned GPT-2 on IMDb Dataset
+================================================================================
+
+Training samples: 8000
+Validation samples: 2000
+Final training loss: 3.7733
+Final validation loss: 3.7750
+
+================================================================================
+
+Review 1:
+[Positive Review] The cinematography in this film is the best I have seen in a film. I think the cinematography is good. The cinematography is good. I really feel that this is a movie for the time being. The cinematography is good. I really like the cinematography. The cinematography is not bad. It doesn't really bother me what the director did. It just doesn't bother me. Just look at what he was doing with the DVD and watch his editing with a grainy grainy grainy filter.  It is a very enjoyable film. The cinem
+
+--------------------------------------------------------------------------------
+
+Review 2:
+[Negative Review] I was disappointed by this movie. I think the first half was the worst but I don't have to remember the whole story in the movie. The rest I just wish it had just been done in the original and a little more in the story. The first half was terrible but the rest was just like the old movies and the movie is just bad.  The acting was pathetic and the plot was stupid. I could have just bought this movie just because it was a bad movie but I don't think it's worth watching.  The main character, the other characters were
+
+--------------------------------------------------------------------------------
+
+Review 3:
+[Positive Review] The plot twist at the end is very amusing in a way that has never been shown in this movie. I love the concept of the family family at their finest and I love the way they live in the suburbs. I don't think the movie is the same as the original. It's definitely a good idea to watch it if you're looking for a comedy. Don't waste your time watching this film or watching it. I think it would be a great movie if you could really see them.  It's a very good movie that comes with the potential of being a
+
+--------------------------------------------------------------------------------
+
+Review 4:
+[Negative Review] The director's vision is so bleak and completely amateurish, I couldn't believe it. This film does not even have a single character.  The dialogue is so pathetic that I would never even get into the dialogue. There's no sense in the dialogue, nothing in it. It just screams 'Dude, don't tell me, don't tell me, don't tell me, don't tell me, don't tell me, don't tell me, don't tell me, don't tell me, don't tell me, don't tell me, don't
+
+--------------------------------------------------------------------------------
+
+Review 5:
+[Positive Review] This is one of the best movies I've ever seen, with the exception of the very first one.  I was surprised to see that the first one had been released. I am still amazed how this movie was made. I also found that it is still very funny, but really fun to watch.  The film is very very good. It has a lot of very interesting moments, which is why it is very very recommended for all ages.   The story of a woman who is in love with her mother is very interesting. The story is very interesting, and
+
+--------------------------------------------------------------------------------
+
+Review 6:
+[Negative Review] The special effects were horrible in this movie, but for this one, it is a waste of the time, and the acting was horrible. There's only one way to get to this movie. I was too scared when the movie was shot and couldn't figure out who to target, and the main villain was a guy named Mike. I think the main villain is a guy named Eric. When he gets killed, they start to get revenge for him. The movie is very good as hell, and is great on a daily basis. I just can't stand this movie.
+
+--------------------------------------------------------------------------------
+
+Review 7:
+[Positive Review] The soundtrack really starts off pretty much as a movie, but that's only a brief time after it starts. This is a good film, it does a decent job of making you care about it. I would recommend it to anyone who isn't a fan of the movie, for those who are like me who want to see something very good and it doesn't disappoint. It's a great film for people who have watched it in person, I'm sure, but I think it's worth a look. It's not bad, but it's a great movie for anyone who
+
+--------------------------------------------------------------------------------
+
+Review 8:
+[Negative Review] I couldn't stop watching because I felt sorry for all of the reactions to this movie. I knew a lot of people in the movie would hate it, but I was afraid they would all have a problem with this movie, because it didn't look good, which is why it got so bad. I was very disappointed by the casting, but I can't recommend this movie to anyone.  I want to thank all of the reviewers. I have no complaints about the acting. I didn't like the actors and the acting, and the acting were just terrible. All the
+
+--------------------------------------------------------------------------------
+
